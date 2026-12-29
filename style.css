@@ -16,6 +16,11 @@ figure img {
     box-sizing: border-box;
 }
 
+.container {
+ width: min(100% - 32px, 1100px);
+ margin-inline: auto;
+}
+
 html {
     scroll-behavior: smooth;
 }
@@ -87,8 +92,9 @@ section {
 }
 
 img {
-    max-width: 100%;
-    height: auto;
+   max-width: 100%;
+   height: auto;
+   display: block;
 }
 
 h1, h2, h3 {
